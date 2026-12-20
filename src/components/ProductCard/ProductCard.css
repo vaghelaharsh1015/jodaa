@@ -1,0 +1,140 @@
+.product-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease,
+    border-color 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--border-strong);
+}
+
+.product-card-media {
+  position: relative;
+  background: linear-gradient(180deg, var(--bg-secondary) 0%, #f9f8f5 100%);
+  padding: 1.1rem 1.1rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.product-card-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.product-card-code {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+}
+
+.card-wish-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--text-primary);
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.card-wish-btn:hover {
+  transform: scale(1.1);
+}
+
+.card-wish-btn.liked {
+  color: var(--accent);
+}
+
+.product-card-art {
+  width: 100%;
+  padding: 1.1rem 0 0.75rem;
+  display: flex;
+  justify-content: center;
+}
+
+.card-shoe-svg {
+  width: 85%;
+  max-width: 230px;
+  height: auto;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.product-card:hover .card-shoe-svg {
+  transform: scale(1.06) rotate(-3deg);
+}
+
+.product-card-hover-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+}
+
+.product-card-body {
+  padding: 1.1rem 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  flex: 1;
+}
+
+.product-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.product-card-cat {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.product-card-status {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
+.product-card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.product-card-footer {
+  margin-top: auto;
+  padding-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.product-card-swatches {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.mini-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid rgba(14, 14, 16, 0.2);
+}
+
+.product-card-price {
+  font-size: 0.98rem;
+  font-weight: 700;
+}
